@@ -6,7 +6,7 @@
 
 从瓦尔蒙的砖墙废墟打到霜脊山口的雪线。和 31 名 AI 队友一起参加 32 对 32 团队死斗，跟随小队完成战役，或在漫游模式里换一场雨，沿着山路走一走。
 
-[![瓦尔蒙前沿战壕的中文实机画面，点击进入游戏](./preview.jpg)](https://seele1-j.github.io/ashen-front/?lang=zh)
+[![瓦尔蒙车站的游戏引擎实景，小队穿过钟楼前的火光。点击进入中文版。](./preview.jpg)](https://seele1-j.github.io/ashen-front/?lang=zh)
 
 ## 开始游玩
 

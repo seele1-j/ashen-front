@@ -6,7 +6,7 @@
 
 Fight through the ruins of Valmont and up to the snowline at Frost Pass. Join 31 AI teammates in 32 vs 32 Team Deathmatch, lead your squad through the campaign, or set the weather to rain and take a quiet walk in the mountains.
 
-[![Gameplay in the front trench at Valmont. Click to play in English.](./preview-en.jpg)](https://seele1-j.github.io/ashen-front/?lang=en)
+[![A squad crosses Valmont Station in the glow of an explosion. In-engine scene. Click to play in English.](./preview-en.jpg)](https://seele1-j.github.io/ashen-front/?lang=en)
 
 ## Getting started
 
