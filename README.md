@@ -1,24 +1,24 @@
+**简体中文**　/　[English](./README.en.md)
+
 # 灰烬前线 · Ashen Front
 
-**[Play in English](https://seele1-j.github.io/ashen-front/?lang=en)**　·　**[中文游玩](https://seele1-j.github.io/ashen-front/?lang=zh)**　·　[霜脊山口](https://seele1-j.github.io/ashen-front/?map=frost)　·　[自由漫游](https://seele1-j.github.io/ashen-front/#tour)　·　[下载离线版](https://github.com/seele1-j/ashen-front/archive/refs/heads/main.zip)
+**[在线游玩](https://seele1-j.github.io/ashen-front/?lang=zh)**　·　[霜脊山口](https://seele1-j.github.io/ashen-front/?lang=zh&map=frost)　·　[旧镇漫游](https://seele1-j.github.io/ashen-front/?lang=zh#tour)　·　[下载离线版](https://github.com/seele1-j/ashen-front/archive/refs/heads/main.zip)
 
-从瓦尔蒙的砖墙废墟打到霜脊山口的雪线。你可以带着 31 名 AI 队友参加 32 对 32 团队战，也可以挑战单人战役，或者在漫游模式里换个天气，沿着山路走一走。
+从瓦尔蒙的砖墙废墟打到霜脊山口的雪线。和 31 名 AI 队友一起参加 32 对 32 团队死斗，跟随小队完成战役，或在漫游模式里换一场雨，沿着山路走一走。
 
-[![瓦尔蒙全境实机画面](preview.jpg)](https://seele1-j.github.io/ashen-front/)
-
-## Play Ashen Front
-
-Join 31 AI teammates in a 32 vs 32 match, play the campaign or explore at your own pace. Start in [Valmont](https://seele1-j.github.io/ashen-front/?lang=en), head to [Frost Pass](https://seele1-j.github.io/ashen-front/?lang=en&map=frost) or take the [Old Town tour](https://seele1-j.github.io/ashen-front/?lang=en#tour).
-
-Open the game in desktop Chrome or Edge with hardware acceleration and WebGL 2 enabled. Select a mode and click **Deploy**. Each player runs a separate single-player match. To play offline, [download the ZIP](https://github.com/seele1-j/ashen-front/archive/refs/heads/main.zip), extract it and open `index.html`.
-
-Move with **WASD** and look with the mouse. Press **Shift** to sprint, **Space** to jump, **G** for the map, **Tab** for scores and **P** or **Esc** to pause. Select **English** or **简体中文** in the main or pause menu to switch the interface, subtitles and synthesized squad voices without restarting.
+[![瓦尔蒙前沿战壕的中文实机画面，点击进入游戏](./preview.jpg)](https://seele1-j.github.io/ashen-front/?lang=zh)
 
 ## 开始游玩
 
-用电脑上的 Chrome 或 Edge 打开游戏，选择地图和模式，再点「投入战斗」。首次打开需加载约 24 MB 的游戏文件。需要键盘、鼠标和支持 WebGL 2 的硬件加速浏览器。主菜单和暂停页右上角可切换中英文，队友语音和字幕同步切换。
+用电脑上的 Chrome 或 Edge 打开游戏，选择地图和模式，点击 **投入战斗**。首次加载约 24 MB，需要键盘、鼠标和支持 WebGL 2 的硬件加速浏览器。
 
-游戏在本机运行，无需注册。每位玩家独立开局，目前不支持多人联机。想离线玩可以下载 ZIP，解压后用浏览器打开 `index.html`。
+这是单人游戏，无需注册。每位玩家在本机独立开局，目前不支持多人联机。
+
+- **切换语言**　在主菜单或暂停页右上角点 **English** 或 **简体中文**。界面、字幕和队友语音同步切换，当前对局会保留。
+- **离线游玩**　下载 ZIP，解压后用浏览器打开 `index.html`。两张地图、材质和中英文语音都已打包进文件。
+- **调整画质**　如果帧率偏低，点击菜单右上角的画质档位，选择「流畅」。
+
+## 默认操作
 
 | 操作 | 按键 |
 | --- | --- |
@@ -31,11 +31,9 @@ Move with **WASD** and look with the mouse. Press **Shift** to sprint, **Space**
 | 呼叫队友、地图、战绩 | X、G、Tab |
 | 切换天气、全屏、暂停 | T、F、Esc 或 P |
 
-按 **3** 试试点按单发的远星。按 **6** 和 **7** 可以找到两件彩蛋装备。帧率偏低时可在「操控与画面」里切换画质。
+按 **3** 试试点按单发的远星。按 **6** 和 **7** 可以找到两件彩蛋装备。
 
-## 关于这个版本
+## 制作与素材
 
-这里提供浏览器可直接运行的游戏。第一人称近景、两张地图、声音和材质均已打包进 HTML。
-
-渲染使用 [Three.js](https://threejs.org/)，MIT 许可声明随游戏内嵌。天空与材质由 [Poly Haven](https://polyhaven.com/license) 以 CC0 提供。白龙娘使用创作者提供的角色设定图。中英文台词由 Windows 语音合成生成。
+游戏使用 [Three.js](https://threejs.org/) 渲染，MIT 许可声明随游戏内嵌。天空与材质由 [Poly Haven](https://polyhaven.com/license) 以 CC0 提供。白龙娘使用创作者提供的角色设定图。中英文台词由 Windows 语音合成生成。
 
