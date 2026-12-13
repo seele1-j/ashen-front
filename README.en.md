@@ -2,15 +2,15 @@
 
 # Ashen Front
 
-**[Play in English](https://seele1-j.github.io/ashen-front/?lang=en)**　·　[Frost Pass](https://seele1-j.github.io/ashen-front/?lang=en&map=frost)　·　[Old Town Tour](https://seele1-j.github.io/ashen-front/?lang=en#tour)　·　[Download ZIP](https://github.com/seele1-j/ashen-front/archive/refs/heads/main.zip)
+**[Play in English](https://seele1-j.github.io/ashen-front/?lang=en)**　·　[Conquest in Valmont](https://seele1-j.github.io/ashen-front/?lang=en#conquest)　·　[Conquest at Frost Pass](https://seele1-j.github.io/ashen-front/?lang=en&map=frost#conquest)　·　[Old Town Tour](https://seele1-j.github.io/ashen-front/?lang=en#tour)　·　[Download ZIP](https://github.com/seele1-j/ashen-front/archive/refs/heads/main.zip)
 
-Fight through the ruins of Valmont and up to the snowline at Frost Pass. Invite friends to a 32v32 Team Deathmatch, lead your squad through the solo campaign, or set the weather to rain and take a quiet walk in the mountains.
+Fight through the ruins of Valmont and up to the snowline at Frost Pass. Invite friends to play 32v32 Conquest or Team Deathmatch, lead your squad through the solo campaign, or set the weather to rain and take a quiet walk in the mountains.
 
 [![A squad crosses Valmont Station in the glow of an explosion. In-engine scene. Click to play in English.](./preview-en.jpg)](https://seele1-j.github.io/ashen-front/?lang=en)
 
 ## Getting started
 
-Open the game in desktop Chrome or Edge, choose a map and mode, then click **Deploy**. The initial download is about 24 MB. You'll need a keyboard, a mouse and a browser with hardware acceleration and WebGL 2 enabled.
+Open the game in desktop Chrome or Edge, choose a map and mode, then click **Deploy**. The game file is about 31 MB. You'll need a keyboard, a mouse and a browser with hardware-accelerated **WebGPU**.
 
 No account is required. Solo modes work offline. Playing with friends requires a network connection.
 
@@ -18,11 +18,19 @@ No account is required. Solo modes work offline. Playing with friends requires a
 - **Offline play** — Download the ZIP, extract it and open `index.html` in your browser. Both maps, textures and both voice tracks are included.
 - **Performance** — For a higher frame rate, click the current graphics preset at the top right of the menu and select **Low**.
 
+## Conquest
+
+Blue starts with A and B. Red holds D and E. Flag C starts neutral at Valmont Station or Valley Village. Each flag your team holds earns one point every 3 seconds. Kills count toward personal stats. Reach the score limit first or lead when time runs out to win.
+
+- **Capture** — Step inside a flag's circle. The team with more players inside moves the flag. Equal numbers pause progress. Each player who helps complete a capture earns 150 personal points.
+- **Respawn** — Open the map (**G** by default) or wait for the respawn screen. Press **1–5** to select a secure friendly flag or **0** for automatic deployment. If the flag falls, the game picks another spawn.
+- **Spectate** — In solo matches, press **O** to follow a bot and **E** to cycle through players near flags. The match keeps running. Press **O** again to return to first person.
+
 ## Play with friends
 
 Both maps support **2–8 players**. Bots fill the remaining slots in the 64-player match. Friends can join mid-match.
 
-1. The host chooses a map, match length and weather in the main menu. Select **Play with friends**, enter a nickname and click **Create room**.
+1. The host selects **Conquest** or **Team Deathmatch**, then chooses a map, match length and weather. Select **Play with friends**, enter a nickname and click **Create room**.
 2. Click **Copy invite** and share the link. If you downloaded the game, use the 12-character room code and make sure everyone has the latest build.
 3. Friends open the link, enter a nickname, choose Blue to join the host or Red to play against them, then click **Join room**.
 4. The host clicks **Start match**. Friends click **Deploy**. To invite someone during a match, press Esc and open **Room & invites**.
@@ -46,4 +54,4 @@ Press **3** to try Far Star, which fires once per click. A click in the final 0.
 
 ## Credits
 
-Ashen Front uses [Three.js](https://threejs.org/) for rendering. The game includes its MIT license. [Poly Haven](https://polyhaven.com/license) provides the sky and textures under CC0. The White Dragon character uses artwork supplied by its creator. Windows speech synthesis provides the English and Mandarin squad voices.
+Ashen Front uses WebGPU for rendering, [Three.js](https://threejs.org/) for scenes and [Rapier](https://rapier.rs/) for debris physics. [Poly Haven](https://polyhaven.com/license) provides the sky and textures. Sound effects include CC0 samples from [hamsunqiu](https://hamsunqiu.itch.io/modern-military-weapons-sound-pack-38-wav-cc0) and [kurt](https://opengameart.org/content/gunshots). Asset credits and dependency licenses are embedded in the game. The White Dragon character uses artwork supplied by its creator. Windows speech synthesis provides the English and Mandarin squad voices.

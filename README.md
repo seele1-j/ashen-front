@@ -2,15 +2,15 @@
 
 # 灰烬前线 · Ashen Front
 
-**[在线游玩](https://seele1-j.github.io/ashen-front/?lang=zh)**　·　[霜脊山口](https://seele1-j.github.io/ashen-front/?lang=zh&map=frost)　·　[旧镇漫游](https://seele1-j.github.io/ashen-front/?lang=zh#tour)　·　[下载离线版](https://github.com/seele1-j/ashen-front/archive/refs/heads/main.zip)
+**[在线游玩](https://seele1-j.github.io/ashen-front/?lang=zh)**　·　[瓦尔蒙大征服](https://seele1-j.github.io/ashen-front/?lang=zh#conquest)　·　[霜脊山口大征服](https://seele1-j.github.io/ashen-front/?lang=zh&map=frost#conquest)　·　[旧镇漫游](https://seele1-j.github.io/ashen-front/?lang=zh#tour)　·　[下载离线版](https://github.com/seele1-j/ashen-front/archive/refs/heads/main.zip)
 
-从瓦尔蒙的砖墙废墟打到霜脊山口的雪线。邀请朋友一起参加 32 对 32 团队死斗，也可以独自带队完成战役，或在漫游模式里换一场雨，沿着山路走一走。
+从瓦尔蒙的砖墙废墟打到霜脊山口的雪线。和朋友参加 32 对 32 大征服或团队死斗，独自带队完成战役，或在漫游模式里换一场雨，沿着山路走一走。
 
 [![瓦尔蒙车站的游戏引擎实景，小队穿过钟楼前的火光。点击进入中文版。](./preview.jpg)](https://seele1-j.github.io/ashen-front/?lang=zh)
 
 ## 开始游玩
 
-用电脑上的 Chrome 或 Edge 打开游戏，选择地图和模式，点击 **投入战斗**。首次加载约 24 MB，需要键盘、鼠标和支持 WebGL 2 的硬件加速浏览器。
+用电脑上的 Chrome 或 Edge 打开游戏，选择地图和模式，点击 **投入战斗**。游戏文件约 31 MB。游玩需要键盘、鼠标和支持硬件加速的 **WebGPU** 浏览器。
 
 无需注册。单人模式可以离线游玩，好友联机需要网络连接。
 
@@ -18,11 +18,19 @@
 - **离线游玩**　下载 ZIP，解压后用浏览器打开 `index.html`。两张地图、材质和中英文语音都已打包进文件。
 - **调整画质**　如果帧率偏低，点击菜单右上角的画质档位，选择「流畅」。
 
+## 大征服
+
+蓝队控制 A、B，红队控制 D、E。开局中立的 C 点位于瓦尔蒙车站或山谷村。每控制一个据点，团队每 3 秒获得 1 分。击杀计入个人战绩。先达到目标分数或时间结束时得分更高的一方获胜。
+
+- **占领**　进入地图上的据点圆圈。圈内人数较多的一方推动旗帜进度，人数相同则暂停。参与完成占领可获得 150 个人分。
+- **重生**　打开地图（默认 **G**）或等待重生时，按 **1–5** 选择已稳固的己方据点，按 **0** 恢复自动部署。指定据点失守时会自动改派。
+- **观察**　单人对局按 **O** 跟随 AI，按 **E** 轮看据点附近的队员，再按 **O** 返回第一人称。观察期间对局继续。
+
 ## 好友联机
 
 两张地图都支持 **2–8 人** 联机，AI 会补齐 64 个位置。朋友可以中途加入。
 
-1. 房主在主菜单选好地图、比赛时长和天气，点 **好友联机**，输入昵称，点 **创建好友房**。
+1. 房主在主菜单先选 **大征服** 或 **团队死斗**，再选地图、比赛时长和天气。点 **好友联机**，输入昵称，点 **创建好友房**。
 2. 点 **复制邀请链接** 发给朋友。下载版可改用 12 位房间码，双方都要打开新版游戏。
 3. 朋友打开链接，输入昵称，选蓝队与房主合作，或选红队与房主对抗，点 **加入房间**。
 4. 房主点 **开始对局**，朋友点 **进入战场**。对局中按 Esc，点 **房间与邀请** 可以再次复制邀请。
@@ -46,5 +54,5 @@
 
 ## 制作与素材
 
-游戏使用 [Three.js](https://threejs.org/) 渲染，MIT 许可声明随游戏内嵌。天空与材质由 [Poly Haven](https://polyhaven.com/license) 以 CC0 提供。白龙娘使用创作者提供的角色设定图。中英文台词由 Windows 语音合成生成。
+游戏使用 WebGPU 渲染、[Three.js](https://threejs.org/) 构建场景、[Rapier](https://rapier.rs/) 模拟碎块物理。天空与材质来自 [Poly Haven](https://polyhaven.com/license)。音效包含 [hamsunqiu](https://hamsunqiu.itch.io/modern-military-weapons-sound-pack-38-wav-cc0) 和 [kurt](https://opengameart.org/content/gunshots) 的 CC0 采样。素材清单和依赖许可已内嵌。白龙娘使用创作者提供的角色设定图。中英文台词由 Windows 语音合成生成。
 
