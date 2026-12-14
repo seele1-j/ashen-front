@@ -8,7 +8,17 @@ Fight through the ruins of Valmont and up to the snowline at Frost Pass. Invite 
 
 [![A squad crosses Valmont Station in the glow of an explosion. In-engine scene. Click to play in English.](./preview-en.jpg)](https://seele1-j.github.io/ashen-front/?lang=en)
 
-## What's new · 2026-12-14
+## What's new · 2026-12-14 · Four-seat 4×4
+
+- **Take the wheel.** Drive across Valmont and Frost Pass with up to three passengers. Feel the grip change on snow, mud and gravel.
+- **Share the ride.** AI drivers transport squads and can take the wheel for you. Friends on the same team can switch seats. Everyone in the room sees the same vehicle positions, passengers and damage.
+- **Vehicle damage.** Collisions and combat damage the 4×4. Watch for smoke from the engine. At 30% durability, top speed drops. The crew evacuates when the vehicle is destroyed.
+- **Both maps.** Ultra+ adds more detail to the streets of Valmont and the mountain roads of Frost Pass.
+
+[Drive at Frost Pass](https://seele1-j.github.io/ashen-front/?lang=en&map=frost&drive=1#drive)　·　[Drive in Valmont](https://seele1-j.github.io/ashen-front/?lang=en&map=valmont&drive=1#drive)　Press **Y** to let the AI drive, then **C** for the view from the passenger seat.
+
+<details>
+<summary>Earlier on 2026-12-14 · Frost Pass, audio and controls</summary>
 
 - **Frost Pass** — Ultra+ now covers the entire map. Watch cloud shadows cross the slopes, sunlight filter through forest mist and grass spring back underfoot. Wheel ruts cut into the snow.
 - **Graphics and audio** — Improved global illumination, materials and anti-aliasing. Try the new Cinema mix and choose or mute hit sounds for each weapon.
@@ -16,9 +26,11 @@ Fight through the ruins of Valmont and up to the snowline at Frost Pass. Invite 
 
 [Tour Frost Pass on Ultra+](https://seele1-j.github.io/ashen-front/?lang=en&map=frost&show=mountain#tour)　Press **3** for West Lookout, **8** for Red Pines or **T** to change the weather.
 
+</details>
+
 ## Getting started
 
-Open the game in desktop Chrome or Edge, choose a map and mode, then click **Deploy**. The game file is about 32 MB. You'll need a keyboard, a mouse and a browser with hardware-accelerated **WebGPU**.
+Open the game in desktop Chrome or Edge, choose a map and mode, then click **Deploy**. The game file is about 88 MB. You'll need a keyboard, a mouse and a browser with hardware-accelerated **WebGPU**.
 
 No account is required. Solo modes work offline. Playing with friends requires a network connection.
 
@@ -50,6 +62,10 @@ Menus leave the match running. The host should keep the game tab visible. The ro
 | Action | Keys |
 | --- | --- |
 | Move, look around | WASD, mouse |
+| Call a 4×4, board or exit when stopped | B |
+| Drive, handbrake, change camera | WASD, Space, C |
+| Switch seats or ask the AI driver to stop | U |
+| Hand over to an AI driver when stopped | Y |
 | Sprint, jump or vault | Shift, Space |
 | Crouch, slide, go prone | Ctrl, Ctrl while sprinting, Z |
 | Lean left or right | Q / E |
