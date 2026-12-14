@@ -8,14 +8,25 @@ Fight through the ruins of Valmont and up to the snowline at Frost Pass. Invite 
 
 [![A squad crosses Valmont Station in the glow of an explosion. In-engine scene. Click to play in English.](./preview-en.jpg)](https://seele1-j.github.io/ashen-front/?lang=en)
 
-## What's new · 2026-12-14 · Four-seat 4×4
+## What's new · 2026-12-14 · Off-road driving and cockpit
+
+- **Off-road driving** keeps the familiar handling on ordinary roads. Each wheel responds to the ground beneath it. Splash through shallow water and feel how much speed you lose pushing through fences, road signs and sandbags.
+- **Inside the cockpit**, wipers follow the rain and headlights cut through mist. Switch cameras to hear the engine, tires and wind from a different perspective. Nearby blasts rock the body and scatter debris across the hood.
+- **Loadouts and controls** now support three saved equipment pairs and custom keyboard and mouse bindings. Press **B**, then **1** to call a 4×4. Press **F** nearby to board.
+
+[Drive at Frost Pass](https://seele1-j.github.io/ashen-front/?lang=en&map=frost&drive=1#drive)　·　[Drive in Valmont](https://seele1-j.github.io/ashen-front/?lang=en&map=valmont&drive=1#drive)　Press **C** for the cockpit and **T** to cycle to a thunderstorm.
+
+**Playing with friends?** Vehicle impacts and cleared obstacles now sync across the room. Older builds cannot join new rooms. Everyone should refresh the page or download the latest build before hosting or joining.
+
+<details>
+<summary>Earlier on 2026-12-14 · Four-seat 4×4</summary>
 
 - **Take the wheel.** Drive across Valmont and Frost Pass with up to three passengers. Feel the grip change on snow, mud and gravel.
 - **Share the ride.** AI drivers transport squads and can take the wheel for you. Friends on the same team can switch seats. Everyone in the room sees the same vehicle positions, passengers and damage.
 - **Vehicle damage.** Collisions and combat damage the 4×4. Watch for smoke from the engine. At 30% durability, top speed drops. The crew evacuates when the vehicle is destroyed.
 - **Both maps.** Ultra+ adds more detail to the streets of Valmont and the mountain roads of Frost Pass.
 
-[Drive at Frost Pass](https://seele1-j.github.io/ashen-front/?lang=en&map=frost&drive=1#drive)　·　[Drive in Valmont](https://seele1-j.github.io/ashen-front/?lang=en&map=valmont&drive=1#drive)　Press **Y** to let the AI drive, then **C** for the view from the passenger seat.
+</details>
 
 <details>
 <summary>Earlier on 2026-12-14 · Frost Pass, audio and controls</summary>
@@ -43,7 +54,7 @@ No account is required. Solo modes work offline. Playing with friends requires a
 Blue starts with A and B. Red holds D and E. Flag C starts neutral at Valmont Station or Valley Village. Each flag your team holds earns one point every 3 seconds. Kills count toward personal stats. Reach the score limit first or lead when time runs out to win.
 
 - **Capture** — Step inside a flag's circle. The team with more players inside moves the flag. Equal numbers pause progress. Each player who helps complete a capture earns 150 personal points.
-- **Respawn** — Open the map (**G** by default) or wait for the respawn screen. Press **1–5** to select a secure friendly flag or **0** for automatic deployment. If the flag falls, the game picks another spawn.
+- **Respawn** — Open the map (**M** by default) or wait for the respawn screen. Press **1–5** to select a secure friendly flag or **0** for automatic deployment. If the flag falls, the game picks another spawn.
 - **Spectate** — In solo matches, press **O** to follow a bot and **E** to cycle through players near flags. The match keeps running. Press **O** again to return to first person.
 
 ## Play with friends
@@ -62,19 +73,20 @@ Menus leave the match running. The host should keep the game tab visible. The ro
 | Action | Keys |
 | --- | --- |
 | Move, look around | WASD, mouse |
-| Call a 4×4, board or exit when stopped | B |
-| Drive, handbrake, change camera | WASD, Space, C |
-| Switch seats or ask the AI driver to stop | U |
-| Hand over to an AI driver when stopped | Y |
+| Call a 4×4, board or exit when stopped | B then 1, F |
+| Drive, handbrake, change camera, recover vehicle | WASD, Space, C, R |
+| Choose driver, front passenger, rear left or rear right when stopped | 1, 2, 3, 4 |
+| Hand over to an AI driver when stopped or ask the driver to stop | X |
 | Sprint, jump or vault | Shift, Space |
 | Crouch, slide, go prone | Ctrl, Ctrl while sprinting, Z |
 | Lean left or right | Q / E |
 | Fire, aim, reload | Left click, right click, R |
-| Switch weapons | 1–9 or mouse wheel |
-| Rally squad, map, scoreboard | X, G, Tab |
-| Change weather, fullscreen, open menu | T, F, Esc or P |
+| Switch primary and secondary equipment | 1, 2 or mouse wheel |
+| Rally squad on foot | X or B then 2 |
+| Map, scoreboard, performance stats | M, Tab, F9 |
+| Change weather, mute, fullscreen, open menu | T, P, F11, Esc |
 
-Press **3** to try Far Star, which fires once per click. A click in the final 0.2 seconds of the cooldown queues one follow-up. Toggling the scope keeps the timer running. Try **6** and **7** for two hidden surprises.
+Choose your primary and secondary gear in **Loadout**. Changes save automatically and take effect on your next spawn if you edit them during a match. Open **Settings → Key bindings** to set alternate keys and mouse buttons.
 
 ## Credits
 
