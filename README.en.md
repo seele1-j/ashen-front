@@ -8,9 +8,17 @@ Fight through the ruins of Valmont and up to the snowline at Frost Pass. Invite 
 
 [![A squad crosses Valmont Station in the glow of an explosion. In-engine scene. Click to play in English.](./preview-en.jpg)](https://seele1-j.github.io/ashen-front/?lang=en)
 
+## What's new · 2026-12-14
+
+- **Frost Pass** — Ultra+ now covers the entire map. Watch cloud shadows cross the slopes, sunlight filter through forest mist and grass spring back underfoot. Wheel ruts cut into the snow.
+- **Graphics and audio** — Improved global illumination, materials and anti-aliasing. Try the new Cinema mix and choose or mute hit sounds for each weapon.
+- **Controls and feedback** — Smoother sprint transitions and clearer reticles. Show damage numbers for each hit or as a running total.
+
+[Tour Frost Pass on Ultra+](https://seele1-j.github.io/ashen-front/?lang=en&map=frost&show=mountain#tour)　Press **3** for West Lookout, **8** for Red Pines or **T** to change the weather.
+
 ## Getting started
 
-Open the game in desktop Chrome or Edge, choose a map and mode, then click **Deploy**. The game file is about 31 MB. You'll need a keyboard, a mouse and a browser with hardware-accelerated **WebGPU**.
+Open the game in desktop Chrome or Edge, choose a map and mode, then click **Deploy**. The game file is about 32 MB. You'll need a keyboard, a mouse and a browser with hardware-accelerated **WebGPU**.
 
 No account is required. Solo modes work offline. Playing with friends requires a network connection.
 
@@ -46,7 +54,7 @@ Menus leave the match running. The host should keep the game tab visible. The ro
 | Crouch, slide, go prone | Ctrl, Ctrl while sprinting, Z |
 | Lean left or right | Q / E |
 | Fire, aim, reload | Left click, right click, R |
-| Switch weapons | 1–7 or mouse wheel |
+| Switch weapons | 1–9 or mouse wheel |
 | Rally squad, map, scoreboard | X, G, Tab |
 | Change weather, fullscreen, open menu | T, F, Esc or P |
 
