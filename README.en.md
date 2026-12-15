@@ -2,7 +2,7 @@
 
 # Ashen Front
 
-**[Download the game · 2026.12.15 (ZIP)](https://github.com/seele1-j/ashen-front/releases/download/v2026.12.15/Ashen-Front-2026.12.15.zip)**　·　[All releases](https://github.com/seele1-j/ashen-front/releases)　·　[Web edition · 2026.12.14](https://seele1-j.github.io/ashen-front/?lang=en)
+**[Download the game · 2026.12.15.1 (ZIP)](https://github.com/seele1-j/ashen-front/releases/download/v2026.12.15.1/Ashen-Front-2026.12.15.1.zip)**　·　[All releases](https://github.com/seele1-j/ashen-front/releases)　·　[Web edition · 2026.12.14](https://seele1-j.github.io/ashen-front/?lang=en)
 
 New builds are available through GitHub Releases. Extract the ZIP and open `AshenFront.html` in desktop Chrome or Edge. Everyone in a multiplayer room should use the same build.
 
@@ -10,13 +10,23 @@ Fight through the ruins of Valmont and up to the snowline at Frost Pass. Invite 
 
 [![A squad crosses Valmont Station in the glow of an explosion. In-engine scene.](./preview-en.jpg)](https://github.com/seele1-j/ashen-front/releases/latest)
 
-## What's new · 2026-12-15 · Indoor Range and Pattern Lab
+## What's new · 2026.12.15.1 · Terrain, Structural Damage and Spreading Fires
+
+- **Battlefield and terrain** — Barrages build, peak and fall quiet. Distant flashes and echoes carry across the map. Nearby impacts leave craters and flatten vegetation. You can feel the uneven ground on foot and behind the wheel.
+- **Partial collapse** — 32 wall sections across Valmont and Frost Pass can give way. Upper walls and eaves fall in stages, opening new paths. Rain and snow can enter through gaps in the roof.
+- **Fire and weather** — New fires spread downwind and can bring down cracked walls. Rain suppresses the flames, leaving steam and scorch marks. Flames and falling debris cause no additional player or AI damage.
+- **Multiplayer** — Players joining or reconnecting see the same craters, openings and active fires. **Everyone needs build 2026.12.15.1. Room codes from earlier builds are incompatible.**
+
+<details>
+<summary>Earlier on 2026-12-15 · Indoor Range and Pattern Lab</summary>
 
 - **Indoor Range** adds stationary targets, moving targets and a 60-second challenge. Press **B** in free practice to bring up the impact wall. Marks stay visible when you switch gear.
 - **Pattern Lab** gives Storm VII, Flux and Quackers distinct recoil patterns. The M4 keeps its previous feel. Overlay up to five runs to compare impacts, reticle motion and camera movement.
 - **First-person view** now transitions more smoothly as you move and zoom. Distant shots have updated flight and drop effects. Toggle **Flowing tracers** in Settings.
 
 The ZIP includes shortcuts for the range (`Range.html`), the impact wall (`Range-Wall.html`) and the Pattern Lab (`M4-Lab.html`).
+
+</details>
 
 <details>
 <summary>2026-12-14 · Off-road driving and cockpit</summary>

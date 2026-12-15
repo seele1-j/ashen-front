@@ -2,7 +2,7 @@
 
 # 灰烬前线 · Ashen Front
 
-**[下载游戏 · 2026.12.15（ZIP）](https://github.com/seele1-j/ashen-front/releases/download/v2026.12.15/Ashen-Front-2026.12.15.zip)**　·　[所有版本](https://github.com/seele1-j/ashen-front/releases)　·　[网页版 · 2026.12.14](https://seele1-j.github.io/ashen-front/?lang=zh)
+**[下载游戏 · 2026.12.15.1（ZIP）](https://github.com/seele1-j/ashen-front/releases/download/v2026.12.15.1/Ashen-Front-2026.12.15.1.zip)**　·　[所有版本](https://github.com/seele1-j/ashen-front/releases)　·　[网页版 · 2026.12.14](https://seele1-j.github.io/ashen-front/?lang=zh)
 
 新版通过 GitHub Releases 提供。解压后用电脑上的 Chrome 或 Edge 打开 `AshenFront.html`。联机时请大家使用同一个版本。
 
@@ -10,13 +10,23 @@
 
 [![瓦尔蒙车站的游戏引擎实景，小队穿过钟楼前的火光。](./preview.jpg)](https://github.com/seele1-j/ashen-front/releases/latest)
 
-## 更新日志 · 2026-12-15 · 室内靶场与轨迹试验场
+## 更新日志 · 2026.12.15.1 · 战场地形、建筑坍塌与火势蔓延
+
+- **战场与地形**　炮火有高峰和间歇，远处能看见闪光、听见回声。近处的冲击会留下弹坑，压倒植被，改变步行和行车时的地面起伏。
+- **局部坍塌**　瓦尔蒙和霜脊山口共有 32 处墙段可坍塌。墙面破裂后，上层墙体和屋檐会分段落下，留下能穿过的缺口。雨雪也会从破损的屋顶落进室内。
+- **火势与天气**　新燃起的火会顺风蔓延，持续高温能让开裂的墙段倒塌。降雨会压低火势，留下蒸汽和焦痕。火焰和落石暂不额外扣血。
+- **好友联机**　中途加入或重连时，弹坑、建筑缺口和正在燃烧的火点会同步恢复。**请全员更新到 2026.12.15.1，旧版房间码不通用。**
+
+<details>
+<summary>2026.12.15 · 室内靶场与轨迹试验场</summary>
 
 - **室内靶场**　新增固定靶、移动靶和 60 秒挑战。自由练习时按 **B** 切到弹孔墙，换装备后也能保留落点。
 - **轨迹试验场**　风暴 VII、流光和嘎嘎号各有独立的后座轨迹，M4 保留原有手感。可叠加最近五轮，对比落点、准心和镜头运动。
 - **第一人称视角**　调整移动和开镜时的视野过渡，更新远处的飞行与下坠表现。可在「操控与画面」中开关流动曳光。
 
 压缩包中可直接打开 `Range.html`（靶场）、`Range-Wall.html`（弹孔墙）或 `M4-Lab.html`（轨迹试验场）。
+
+</details>
 
 <details>
 <summary>2026-12-14 · 越野与座舱</summary>
