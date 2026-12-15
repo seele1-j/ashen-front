@@ -2,13 +2,26 @@
 
 # 灰烬前线 · Ashen Front
 
-**[在线游玩](https://seele1-j.github.io/ashen-front/?lang=zh)**　·　[瓦尔蒙大征服](https://seele1-j.github.io/ashen-front/?lang=zh#conquest)　·　[霜脊山口大征服](https://seele1-j.github.io/ashen-front/?lang=zh&map=frost#conquest)　·　[旧镇漫游](https://seele1-j.github.io/ashen-front/?lang=zh#tour)　·　[下载离线版](https://github.com/seele1-j/ashen-front/archive/refs/heads/main.zip)
+**[下载游戏 · 2026.12.15（ZIP）](https://github.com/seele1-j/ashen-front/releases/download/v2026.12.15/Ashen-Front-2026.12.15.zip)**　·　[所有版本](https://github.com/seele1-j/ashen-front/releases)　·　[网页版 · 2026.12.14](https://seele1-j.github.io/ashen-front/?lang=zh)
+
+新版通过 GitHub Releases 提供。解压后用电脑上的 Chrome 或 Edge 打开 `AshenFront.html`。联机时请大家使用同一个版本。
 
 从瓦尔蒙的砖墙废墟打到霜脊山口的雪线。和朋友参加 32 对 32 大征服或团队死斗，独自带队完成战役，或在漫游模式里换一场雨，沿着山路走一走。
 
-[![瓦尔蒙车站的游戏引擎实景，小队穿过钟楼前的火光。点击进入中文版。](./preview.jpg)](https://seele1-j.github.io/ashen-front/?lang=zh)
+[![瓦尔蒙车站的游戏引擎实景，小队穿过钟楼前的火光。](./preview.jpg)](https://github.com/seele1-j/ashen-front/releases/latest)
 
-## 更新日志 · 2026-12-14 · 越野与座舱
+## 更新日志 · 2026-12-15 · 室内靶场与轨迹试验场
+
+- **室内靶场**　新增固定靶、移动靶和 60 秒挑战。自由练习时按 **B** 切到弹孔墙，换装备后也能保留落点。
+- **轨迹试验场**　风暴 VII、流光和嘎嘎号各有独立的后座轨迹，M4 保留原有手感。可叠加最近五轮，对比落点、准心和镜头运动。
+- **第一人称视角**　调整移动和开镜时的视野过渡，更新远处的飞行与下坠表现。可在「操控与画面」中开关流动曳光。
+
+压缩包中可直接打开 `Range.html`（靶场）、`Range-Wall.html`（弹孔墙）或 `M4-Lab.html`（轨迹试验场）。
+
+<details>
+<summary>2026-12-14 · 越野与座舱</summary>
+
+网页版快捷入口　[瓦尔蒙大征服](https://seele1-j.github.io/ashen-front/?lang=zh#conquest)　·　[霜脊山口大征服](https://seele1-j.github.io/ashen-front/?lang=zh&map=frost#conquest)　·　[旧镇漫游](https://seele1-j.github.io/ashen-front/?lang=zh#tour)
 
 - **越野驾驶**　保留日常驾驶手感。四轮分别感受路面变化，涉水会溅起水花，撞开木栅栏、路标和沙袋会损失不同程度的车速。
 - **雨天座舱**　雨刷随雨量调速，车灯照亮前方雨雾。切换视角能听出引擎、风声和轮胎声的变化。附近的冲击会震动车身，碎石会弹上引擎盖。
@@ -16,10 +29,12 @@
 
 [霜脊山口试驾](https://seele1-j.github.io/ashen-front/?lang=zh&map=frost&drive=1#drive)　·　[瓦尔蒙试驾](https://seele1-j.github.io/ashen-front/?lang=zh&map=valmont&drive=1#drive)　按 **C** 进入座舱，按 **T** 切到雷暴。
 
-**联机提醒**　同车玩家现在能看到相同的车身冲击和撞开的障碍物。新旧版本的房间不互通，请大家刷新网页或重新下载离线版后再建房。
+**联机更新**　同车玩家现在能看到相同的车身冲击和撞开的障碍物。
+
+</details>
 
 <details>
-<summary>同日早些时候 · 四座越野吉普</summary>
+<summary>2026-12-14 · 四座越野吉普</summary>
 
 - **开车上前线**　瓦尔蒙和霜脊山口都能试驾。吉普能坐四人，雪地、泥地和碎石路上的抓地力各有不同。
 - **和队友同乘**　AI 会开车接送小队，也能替你驾驶。联机时，同队好友可以换座接手，所有人都能看到车辆的位置、乘员和车况。
@@ -29,7 +44,7 @@
 </details>
 
 <details>
-<summary>同日早些时候 · 山地画质、声音和操作</summary>
+<summary>2026-12-14 · 山地画质、声音和操作</summary>
 
 - **霜脊山口**　全图开放「超极致」画质。云影掠过山坡，阳光穿过林间薄雾，雪地车辙和踩过后回弹的草丛也有了更多细节。
 - **画面和声音**　升级全局光照、材质和抗锯齿。新增影院混音，命中音可按装备分别选择或关闭。
@@ -46,7 +61,7 @@
 无需注册。单人模式可以离线游玩，好友联机需要网络连接。
 
 - **切换语言**　在主菜单或暂停页右上角点 **English** 或 **简体中文**。界面、字幕和队友语音同步切换，当前对局会保留。
-- **离线游玩**　下载 ZIP，解压后用浏览器打开 `index.html`。两张地图、材质和中英文语音都已打包进文件。
+- **离线游玩**　从 [Releases](https://github.com/seele1-j/ashen-front/releases/latest) 下载文件名以 `Ashen-Front-` 开头的 ZIP。两张地图、材质和中英文语音都已打包进 `AshenFront.html`。
 - **调整画质**　如果帧率偏低，点击菜单右上角的画质档位，选择「流畅」。
 
 ## 大征服
@@ -62,8 +77,8 @@
 两张地图都支持 **2–8 人** 联机，AI 会补齐 64 个位置。朋友可以中途加入。
 
 1. 房主在主菜单先选 **大征服** 或 **团队死斗**，再选地图、比赛时长和天气。点 **好友联机**，输入昵称，点 **创建好友房**。
-2. 点 **复制邀请链接** 发给朋友。下载版可改用 12 位房间码，双方都要打开新版游戏。
-3. 朋友打开链接，输入昵称，选蓝队与房主合作，或选红队与房主对抗，点 **加入房间**。
+2. 把 12 位房间码发给朋友。请大家使用同一份下载包。
+3. 朋友打开游戏，在 **好友联机** 里输入房间码和昵称，选蓝队与房主合作，或选红队与房主对抗，点 **加入房间**。
 4. 房主点 **开始对局**，朋友点 **进入战场**。对局中按 Esc，点 **房间与邀请** 可以再次复制邀请。
 
 打开菜单时比赛继续。请房主保持游戏标签页可见，房主离开后房间关闭。联机使用 [PeerJS](https://peerjs.com/) 公共服务，直连时对方可能看到你的公网 IP。请只和信任的朋友分享邀请。

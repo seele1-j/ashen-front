@@ -2,13 +2,26 @@
 
 # Ashen Front
 
-**[Play in English](https://seele1-j.github.io/ashen-front/?lang=en)**　·　[Conquest in Valmont](https://seele1-j.github.io/ashen-front/?lang=en#conquest)　·　[Conquest at Frost Pass](https://seele1-j.github.io/ashen-front/?lang=en&map=frost#conquest)　·　[Old Town Tour](https://seele1-j.github.io/ashen-front/?lang=en#tour)　·　[Download ZIP](https://github.com/seele1-j/ashen-front/archive/refs/heads/main.zip)
+**[Download the game · 2026.12.15 (ZIP)](https://github.com/seele1-j/ashen-front/releases/download/v2026.12.15/Ashen-Front-2026.12.15.zip)**　·　[All releases](https://github.com/seele1-j/ashen-front/releases)　·　[Web edition · 2026.12.14](https://seele1-j.github.io/ashen-front/?lang=en)
+
+New builds are available through GitHub Releases. Extract the ZIP and open `AshenFront.html` in desktop Chrome or Edge. Everyone in a multiplayer room should use the same build.
 
 Fight through the ruins of Valmont and up to the snowline at Frost Pass. Invite friends to play 32v32 Conquest or Team Deathmatch, lead your squad through the solo campaign, or set the weather to rain and take a quiet walk in the mountains.
 
-[![A squad crosses Valmont Station in the glow of an explosion. In-engine scene. Click to play in English.](./preview-en.jpg)](https://seele1-j.github.io/ashen-front/?lang=en)
+[![A squad crosses Valmont Station in the glow of an explosion. In-engine scene.](./preview-en.jpg)](https://github.com/seele1-j/ashen-front/releases/latest)
 
-## What's new · 2026-12-14 · Off-road driving and cockpit
+## What's new · 2026-12-15 · Indoor Range and Pattern Lab
+
+- **Indoor Range** adds stationary targets, moving targets and a 60-second challenge. Press **B** in free practice to bring up the impact wall. Marks stay visible when you switch gear.
+- **Pattern Lab** gives Storm VII, Flux and Quackers distinct recoil patterns. The M4 keeps its previous feel. Overlay up to five runs to compare impacts, reticle motion and camera movement.
+- **First-person view** now transitions more smoothly as you move and zoom. Distant shots have updated flight and drop effects. Toggle **Flowing tracers** in Settings.
+
+The ZIP includes shortcuts for the range (`Range.html`), the impact wall (`Range-Wall.html`) and the Pattern Lab (`M4-Lab.html`).
+
+<details>
+<summary>2026-12-14 · Off-road driving and cockpit</summary>
+
+Web edition　[Conquest in Valmont](https://seele1-j.github.io/ashen-front/?lang=en#conquest)　·　[Conquest at Frost Pass](https://seele1-j.github.io/ashen-front/?lang=en&map=frost#conquest)　·　[Old Town Tour](https://seele1-j.github.io/ashen-front/?lang=en#tour)
 
 - **Off-road driving** keeps the familiar handling on ordinary roads. Each wheel responds to the ground beneath it. Splash through shallow water and feel how much speed you lose pushing through fences, road signs and sandbags.
 - **Inside the cockpit**, wipers follow the rain and headlights cut through mist. Switch cameras to hear the engine, tires and wind from a different perspective. Nearby blasts rock the body and scatter debris across the hood.
@@ -16,7 +29,9 @@ Fight through the ruins of Valmont and up to the snowline at Frost Pass. Invite 
 
 [Drive at Frost Pass](https://seele1-j.github.io/ashen-front/?lang=en&map=frost&drive=1#drive)　·　[Drive in Valmont](https://seele1-j.github.io/ashen-front/?lang=en&map=valmont&drive=1#drive)　Press **C** for the cockpit and **T** to cycle to a thunderstorm.
 
-**Playing with friends?** Vehicle impacts and cleared obstacles now sync across the room. Older builds cannot join new rooms. Everyone should refresh the page or download the latest build before hosting or joining.
+**Multiplayer** now syncs vehicle impacts and cleared obstacles across the room.
+
+</details>
 
 <details>
 <summary>Earlier on 2026-12-14 · Four-seat 4×4</summary>
@@ -46,7 +61,7 @@ Open the game in desktop Chrome or Edge, choose a map and mode, then click **Dep
 No account is required. Solo modes work offline. Playing with friends requires a network connection.
 
 - **Language** — Select **English** or **简体中文** at the top right of the main or pause menu. The interface, subtitles and squad voices switch together without restarting the match.
-- **Offline play** — Download the ZIP, extract it and open `index.html` in your browser. Both maps, textures and both voice tracks are included.
+- **Offline play** — Download the ZIP whose name starts with `Ashen-Front-` from [Releases](https://github.com/seele1-j/ashen-front/releases/latest). Both maps, textures and both voice tracks are bundled in `AshenFront.html`.
 - **Performance** — For a higher frame rate, click the current graphics preset at the top right of the menu and select **Low**.
 
 ## Conquest
@@ -62,8 +77,8 @@ Blue starts with A and B. Red holds D and E. Flag C starts neutral at Valmont St
 Both maps support **2–8 players**. Bots fill the remaining slots in the 64-player match. Friends can join mid-match.
 
 1. The host selects **Conquest** or **Team Deathmatch**, then chooses a map, match length and weather. Select **Play with friends**, enter a nickname and click **Create room**.
-2. Click **Copy invite** and share the link. If you downloaded the game, use the 12-character room code and make sure everyone has the latest build.
-3. Friends open the link, enter a nickname, choose Blue to join the host or Red to play against them, then click **Join room**.
+2. Share the 12-character room code with friends. Everyone should use the same download.
+3. Friends open **Play with friends**, enter the code and a nickname, choose Blue to join the host or Red to play against them, then click **Join room**.
 4. The host clicks **Start match**. Friends click **Deploy**. To invite someone during a match, press Esc and open **Room & invites**.
 
 Menus leave the match running. The host should keep the game tab visible. The room closes when the host leaves. Online rooms use public [PeerJS](https://peerjs.com/) services. Direct connections may reveal your public IP to other players, so share invites only with people you trust.
