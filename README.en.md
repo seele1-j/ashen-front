@@ -4,13 +4,23 @@
 
 **[Download the game · 2026.12.15.1 (ZIP)](https://github.com/seele1-j/ashen-front/releases/download/v2026.12.15.1/Ashen-Front-2026.12.15.1.zip)**　·　[All releases](https://github.com/seele1-j/ashen-front/releases)　·　[Web edition · 2026.12.14](https://seele1-j.github.io/ashen-front/?lang=en)
 
-New builds are available through GitHub Releases. Extract the ZIP and open `AshenFront.html` in desktop Chrome or Edge. Everyone in a multiplayer room should use the same build.
+> **Development update · 2026.12.16.9**　Lieyu is in development. The ZIP above is still version 2026.12.15.1 and the web edition is still 2026.12.14. Neither includes the island yet.
+
+Extract the ZIP and open `AshenFront.html` in desktop Chrome or Edge. Everyone in a multiplayer room should use the same build.
 
 Fight through the ruins of Valmont and up to the snowline at Frost Pass. Invite friends to play 32v32 Conquest or Team Deathmatch, lead your squad through the solo campaign, or set the weather to rain and take a quiet walk in the mountains.
 
 [![A squad crosses Valmont Station in the glow of an explosion. In-engine scene.](./preview-en.jpg)](https://github.com/seele1-j/ashen-front/releases/latest)
 
-## What's new · 2026.12.15.1 · Terrain, Structural Damage and Spreading Fires
+## Dev log · 2026.12.16.9 · Lieyu’s ocean, weather and volumetric clouds
+
+Switch from clear skies to a thunderstorm in the offshore view. Cloud shadows cross the water, the wind whips up whitecaps, and a flash inside the clouds precedes the roll of distant thunder. After the rain stops, the streets slowly lose their sheen.
+
+- **Island matches** — The 1:1 map of Lieyu supports 32v32 Team Deathmatch and Conquest, plus 64-player Battle Royale in solos, duos and squads of four. In team Battle Royale, friends who join with the same room code play together. Everyone starts with gear.
+- **From town to shore** — Roofs and façades follow 2,157 building footprints. Shops, balconies and paving line the streets. Along the coast, waves break over sandy shallows and buildings reflect in the water. The coastal tour offers five viewpoints.
+- **Elsewhere** — An offline Map Lab and two customizable utility slots join the game. Valmont and Frost Pass now have updated lighting, reactive vegetation and smoother movement on stairs.
+
+## Downloadable build · 2026.12.15.1 · Terrain, Structural Damage and Spreading Fires
 
 - **Battlefield and terrain** — Barrages build, peak and fall quiet. Distant flashes and echoes carry across the map. Nearby impacts leave craters and flatten vegetation. You can feel the uneven ground on foot and behind the wheel.
 - **Partial collapse** — 32 wall sections across Valmont and Frost Pass can give way. Upper walls and eaves fall in stages, opening new paths. Rain and snow can enter through gaps in the roof.
